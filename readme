@@ -1,0 +1,20 @@
+¿Qué hace un JOIN?
+Un JOIN sirve para juntar datos de dos o más tablas en una sola consulta. O sea, es como decirle a la base de datos “traeme información que está separada pero que tiene relación
+
+Diferencia entre INNER JOIN, LEFT JOIN, RIGHT JOIN y FULL JOIN
+INNER JOIN: solo muestra los datos que coinciden en ambas tablas. Si no hay relación, no sale nada.
+LEFT JOIN: muestra todo lo de la tabla izquierda y lo que coincida de la derecha. Si no hay coincidencia, salen valores NULL.
+RIGHT JOIN: es lo mismo que el LEFT pero al revés, muestra todo lo de la tabla derecha.
+FULL JOIN: muestra todo de ambas tablas, coincidan o no. Donde no hay relación, pone NULL.
+
+¿Qué es una clave foránea?
+Es un campo en una tabla que apunta a la clave primaria de otra tabla. Sirve para relacionar tablas entre sí.
+
+¿Qué es una relación muchos a muchos?
+Es cuando varios registros de una tabla se relacionan con varios de otra. Por ejemplo, un estudiante puede estar en varios cursos y un curso puede tener varios estudiantes.
+
+¿Para qué sirve GROUP BY?
+Sirve para agrupar datos que tienen algo en común, por ejemplo agrupar ventas por cliente o por fecha.
+
+¿Qué hace HAVING?
+HAVING es como un filtro pero para los datos agrupados. Se usa después de GROUP BY para poner condiciones a los grupos.
